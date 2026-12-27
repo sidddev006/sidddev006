@@ -13,4 +13,4 @@
 - **Food Delivery Order Management System (Java)** — CLI backend modeling menu items, order lifecycles, and platform state transitions.
 - **CineMatch** — Full-stack movie recommendation web app built with Flask, SQLite, and the TMDB API.
 
-**Reach me:** sidd.dev006@gmail.com · [LinkedIn](#)
+**Reach me:** sidd.dev006@gmail.com · [LinkedIn](#https://www.linkedin.com/in/siddharth-mishra-867b21308/)
